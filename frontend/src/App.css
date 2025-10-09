@@ -1,0 +1,131 @@
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #f0f2f5;
+  color: #333;
+  margin: 0;
+  padding: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+.app-container {
+  background: white;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  width: 100%;
+  max-width: 450px;
+  text-align: center;
+}
+
+h1 {
+  color: #007bff;
+  margin-bottom: 30px;
+  font-size: 2em;
+}
+
+/* Стилі для компонента WeatherInput */
+.weather-input-container {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.city-input {
+  flex-grow: 1;
+  padding: 12px 15px;
+  border: 2px solid #ccc;
+  border-radius: 8px;
+  font-size: 1em;
+  transition: border-color 0.3s;
+}
+
+.city-input:focus {
+  border-color: #007bff;
+  outline: none;
+}
+
+.search-button {
+  padding: 12px 20px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  border-radius: 8px;
+  cursor: pointer;
+  font-size: 1em;
+  font-weight: bold;
+  transition: background-color 0.3s, transform 0.1s;
+}
+
+.search-button:hover {
+  background-color: #0056b3;
+}
+
+.search-button:active {
+  transform: scale(0.98);
+}
+
+/* Стилі для компонента WeatherDisplay */
+.weather-card {
+  background-color: #e6f0ff;
+  border: 1px solid #cce0ff;
+  border-radius: 10px;
+  padding: 25px;
+  margin-top: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.weather-card h2 {
+  color: #007bff;
+  margin-top: 0;
+  font-size: 1.5em;
+}
+
+.weather-main-info {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 20px 0;
+}
+
+.weather-icon {
+  width: 80px;
+  height: 80px;
+}
+
+.temperature {
+  font-size: 4em;
+  font-weight: 300;
+  color: #333;
+  margin-left: 10px;
+}
+
+.description {
+  font-size: 1.2em;
+  font-style: italic;
+  color: #555;
+  margin-bottom: 20px;
+}
+
+.details p {
+  margin: 5px 0;
+  font-size: 0.95em;
+  color: #666;
+}
+
+/* Стилі для повідомлень */
+.loading-message {
+  color: #ff9800;
+  font-weight: bold;
+}
+
+.error-message {
+  color: #d9534f;
+  font-weight: bold;
+  background-color: #f2dede;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ebccd1;
+}
